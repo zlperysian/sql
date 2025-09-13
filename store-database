@@ -1,0 +1,18 @@
+-- This is a comment.
+CREATE TABLE store(id INTEGER PRIMARY KEY, name TEXT, price INTEGER, inventory INTEGER, fill INTEGER);
+INSERT INTO store VALUES( 1, "colostomy bags", 4.00, 6, 1);
+INSERT INTO store VALUES( 2, "hyper-sonic wheel chair", 5.50, 1, 1);
+INSERT INTO store VALUES( 3, "rocket-powered diapers", 1990.00, 6, 1);
+INSERT INTO store VALUES( 4, "spring-loaded fruit roll-up", 2.99, 55, 1);
+INSERT INTO store VALUES( 5, "grass-fed hotdog buns", 2.00, 12, 1);
+INSERT INTO store VALUES( 6, "homophobic roller skates", 45.00, 2, 1);
+INSERT INTO store VALUES( 7, "rat shit-flavored jello", 8.00, 150, 1);
+INSERT INTO store VALUES( 8, "fire-breathing sandwich bags", 18.25, 49, 1);
+INSERT INTO store VALUES( 9, "addiction-free crystal meth", 150.00, 17, 1);
+INSERT INTO store VALUES( 10, "I HATE NAZIS", -10.00, 1000, 1);
+INSERT INTO store VALUES( 11, "tarbinator", 255.29, 5, 1);
+INSERT INTO store VALUES( 12, "dih-flavored playdoh", 32.75, 21, 1);
+INSERT INTO store VALUES( 13, "Charlie Kirk respect", 400.00, NULL, 1);
+INSERT INTO store VALUES( 14, "male tampons", 15.20, 0, 1);
+INSERT INTO store VALUES( 15, "prepackaged puke", 25.09, 99, 1);
+SELECT id, name, inventory FROM store ORDER BY price;
